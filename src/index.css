@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+
+@theme{
+    --font-inter : "inter", sans-serif;
+    --font-archivo: "archivo", sans-serif;
+    --color-primary: #090C10;
+    --color-green: #CDFA89;
+    /* Page background token for the `bg-bg` utility used across components */
+    --color-bg: #F6F7F8;
+}
+
+/* Variable fonts served from the public/ directory (base URL "/fonts/...") */
+@font-face {
+    font-family: "inter";
+    src: url("/fonts/Inter/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "archivo";
+    src: url("/fonts/Archivo/Archivo-VariableFont_wdth,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ---- Base: টাইপোগ্রাফি ও রঙের ফাইন-টিউন ---- */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+    }
+    body {
+        /* ডিফল্ট টেক্সট ফন্ট = Inter; হেডিং = Archivo (নিচে) */
+        font-family: var(--font-inter);
+        color: var(--color-primary);
+        background-color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        /* ডিজাইন সিস্টেম: সব হেডিং ব্র্যান্ড ডিসপ্লে ফন্টে, সূক্ষ্ম ট্র্যাকিং */
+        font-family: var(--font-archivo);
+        letter-spacing: -0.02em;
+    }
+    p {
+        text-wrap: pretty;
+    }
+    /* ব্র্যান্ড লাইম রঙে টেক্সট সিলেকশন */
+    ::selection {
+        background-color: var(--color-green);
+        color: #002E25;
+    }
+    /* কীবোর্ড ফোকাসে ব্র্যান্ড-রঙের দৃশ্যমান রিং (অ্যাক্সেসিবিলিটি) */
+    :focus-visible {
+        outline: 2px solid var(--color-green);
+        outline-offset: 2px;
+    }
+}
+
+@layer components{
+    .primaryTxt {
+        @apply text-[#3C4049] text-[14px] font-inter 
+    }
+}
+@layer components{
+    .headingTxt {
+        @apply text-[#002E25] font-archivo 
+    }
+}
+
+@layer components{
+    .learnTxt{
+        @apply  text-[#002E25] font-inter text-[14px] 
+    }
+}
+.container {
+    @apply max-w-298 w-full mx-auto px-4 sm:px-6 lg:px-0
+}
