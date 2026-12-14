@@ -5,7 +5,7 @@ import DylanText from '../../assets/images/Company_pic/DylanText.webp'
 import Fig from '../../assets/images/Company_pic/Fig.webp'
 import FigText from '../../assets/images/Company_pic/FigText.webp'
 import Cecilia from '../../assets/images/Company_pic/Cecilia.webp'
-import CeciliaText from '../../assets/images/Company_pic/CeciliaText.webp'
+import CeciliaText from '../../assets/images/Company_pic/Ceciliatext.webp'
 import { FaFacebook } from "react-icons/fa";
 import { FaTwitter } from "react-icons/fa";
 import { RiInstagramFill } from "react-icons/ri";
